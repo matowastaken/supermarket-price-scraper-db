@@ -1,8 +1,10 @@
 # Supermarket Price Scraper & Database
 
 > Database Systems coursework — team project
+>
+> *Originally developed in 2024; consolidated on GitHub in 2026.*
 
-The original project was an end-to-end data engineering pipeline that scrapes product prices from three major Spanish supermarkets (**Carrefour**, **Mercadona**, **Eroski**), processes the raw data through a fixed ETL pipeline, populates a relational database designed from scratch, and enables cross-supermarket price comparison via SQL queries. In this repository I only include the web scrapers.
+The original project was an end-to-end data engineering pipeline that scrapes product prices from three major Spanish supermarkets (**Carrefour**, **Mercadona**, **Eroski**), processes the raw data through a fixed ETL pipeline, populates a relational database designed from scratch, and enables cross-supermarket price comparison via SQL queries. In this repository we only include the web scrapers.
 
 ---
 
